@@ -1,6 +1,6 @@
 ## Conformación del grupo como instrumento legal
 
-El grupo, conformado por Laureano Daniel Carranza y Dylan Gabriel ``Cabrera, se constituye como una sociedad de hecho. En esta sociedad, ambos miembros son socios igualitarios. No hay empleados ni CEO, ya que ambos socios gestionan todas las actividades del proyecto.
+El grupo, conformado por Laureano Daniel Carranza y Dylan Gabriel Cabrera, se constituye como una sociedad de hecho. En esta sociedad, ambos miembros son socios igualitarios. No hay empleados ni CEO, ya que ambos socios gestionan todas las actividades del proyecto.
 
 ### Contrato:
 
